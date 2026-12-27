@@ -1,0 +1,11 @@
+{
+  "name": "Anime Two Worlds",
+  "short_name": "Anime Worlds",
+  "description": "KonoSuba × Tokyo Ghoul — anime fan collection",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1eb",
+  "theme_color": "#f4f1eb",
+  "icons": []
+}
